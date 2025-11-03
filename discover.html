@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HotSource</title>
+    <link rel="stylesheet" href="assets/css/discover.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <!-- NavBar -->
+        <nav class="mainNav">
+            <a id="logo" href="index.html" aria-label="project logo">Hot Source</a>
+            <span id="burger"><i class="fa-solid fa-bars" aria-label="bruger menu"></i></span>
+            <ul class="navUl">
+                <li><a href="#">Discover</a></li>
+                <li><a href="upload.html">Create</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li id="regButton"><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hero Section -->
+        <div class="heroSection">
+            <h1>Discover</h1>
+            <input type="text" name="" id="" aria-label="search for projects">
+        </div>
+    </header>
+
+    <!-- Card Content -->
+    <section>
+        <div class="statCards">
+
+            <article class="card" aria-label="a card that shows a project from a user">
+                <h2>Fentanala</h2>
+                <p id="projectthumb"><i class="fa-regular fa-cloud"></i></p>
+                <div id="desc">
+                    <p>Type:</p>
+                    <p>client</p>
+                </div>
+                <p id="desc">Description:</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet, sed.</p>
+            </article>
+
+            <article class="card" aria-label="a card that shows a project from a user">
+                <h2>Neosupp</h2>
+                <p id="projectthumb"><i class="fa-solid fa-suitcase"></i></i></p>
+                <div id="desc">
+                    <p>Type:</p>
+                    <p>plugin</p>
+                </div>
+                <p id="desc">Description:</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis, laudantium.</p>
+            </article>
+
+            <article class="card" aria-label="a card that shows a project from a user">
+                <h2>Escape from minecraft</h2>
+                <p id="projectthumb"><i class="fa-solid fa-star"></i></i></p>
+                <div id="desc">
+                    <p>Type:</p>
+                    <p>plugin</p>
+                </div>
+                <p id="desc">Description:</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam, cupiditate!</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <ul id="footerLaw">
+            <li><a href="imprint.html">Imprint</a></li>
+            <li><a href="privacyPolicy.html">Privacy Policy</a></li>
+        </ul>
+        <ul id="footerSocial">
+            <li><a href="https://github.com/Kragger739" target="_blank" aria-label="link to github from this project"><i
+                        class="fa-brands fa-github"></i></a></li>
+            <li><a href="https://instagram.com" target="_blank" aria-label="link to instagram from this project"><i
+                        class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="https://tiktok.com" target="_blank" aria-label="link to tiktok from this project"><i
+                        class="fa-brands fa-tiktok"></i></a></li>
+        </ul>
+    </footer>
+</body>
+
+<!-- Javascript for burger menu -->
+<script>
+    const burger = document.getElementById('burger');
+    const menu = document.querySelector('ul.navUl');
+
+    burger.addEventListener('click', function (e) {
+        e.stopPropagation();
+        menu.classList.toggle('active');
+    });
+
+    document.addEventListener('click', function (e) {
+        if (!menu.contains(e.target) && !burger.contains(e.target)) {
+            menu.classList.remove('active');
+        }
+    });
+</script>
+
+</html>

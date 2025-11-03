@@ -1,0 +1,157 @@
+/* Imports */
+@import url("reset.css");
+@import url("variables.css");
+
+body {
+    font-family: var(--bodyFont);
+    background: var(--bodyColor);
+}
+
+header {
+    font-family: var(--headerFont);
+}
+
+header a {
+    font-size: 2rem;
+}
+
+/* Main Nav start*/
+.mainNav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 10rem;
+    background: var(--accentColor);
+    border-radius: 100px;
+    margin: 0.5rem 0.5rem;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 8rem;
+    color: #FFFFFF;
+}
+
+#logo {
+    font-weight: 800;
+}
+
+.mainNav>ul {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    list-style: none;
+}
+
+#regButton {
+    background-color: rgba(18, 18, 18, 0.9);
+    padding: 10px 30px;
+    border-radius: 100px;
+}
+
+/*Footer*/
+.footer {
+    display: flex;
+    padding: 2rem 10rem;
+    font-family: var(--headerFont);
+    font-weight: 400;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--accentColor);
+    border-radius: 100px;
+    margin: 0.5rem 0.5rem;
+}
+
+#footerSocial {
+    display: flex;
+    list-style: none;
+    font-weight: 300;
+    font-size: x-large;
+}
+
+#footerSocial i {
+    color: var(--bodyColor);
+}
+
+#footerLaw {
+    list-style: none;
+
+}
+
+#burger {
+    display: none;
+    font-size: 64px;
+}
+
+#burger:hover {
+    cursor: pointer;
+}
+
+@media (width < 1220px) {
+
+    #burger {
+        display: block;
+    }
+
+    h1 {
+        font-size: 64px;
+    }
+
+    .mainNav>ul {
+        flex-direction: column;
+        position: absolute;
+        top: 32px;
+        left: 0;
+        right: 0;
+        background: #444;
+        padding: 16px;
+        display: none;
+    }
+
+    .mainNav {
+        padding: 2rem 2rem;
+    }
+
+    .footer {
+        padding: 2rem 2rem;
+    }
+}
+
+/* .bglass {
+    background: linear-gradient(135deg, rgba(18, 18, 18, 0.1), rgba(18, 18, 18, 0));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(18, 18, 18, 0.18);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.pglass {
+    background: linear-gradient(135deg, rgba(80, 36, 225, 0.1), rgba(80, 36, 225, 0));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(18, 18, 18, 0.18);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+} */
+
+.active {
+    display: block !important;
+    border-radius: 100px;
+    height: 580px;
+    width: 480px;
+    background: var(--accentColor) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 150px auto;
+    z-index: 2;
+}
+
+.active>li {
+    background-color: var(--bodyColor);
+    width: 217px;
+    height: 70px;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

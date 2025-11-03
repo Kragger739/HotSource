@@ -1,0 +1,16 @@
+@font-face {
+    font-family: "NunitoSans";
+    src: url(../font/NunitoSans-VariableFont_YTLC\,opsz\,wdth\,wght.ttf);
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url(../font/Roboto-VariableFont_wdth\,wght.ttf);
+}
+
+:root{
+    --headerFont: "NunitoSans", sans-serif;
+    --bodyFont: "Roboto", sans-serif;
+    --bodyColor: #121212;
+    --accentColor: #5024E1;
+}

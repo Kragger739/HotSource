@@ -1,0 +1,89 @@
+/*Hero Section*/
+
+.heroSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+    background: var(--bodyColor);
+}
+
+.heroSection h1 {
+    font-size: 8rem;
+    color: #FFFFFF;
+}
+
+/* cta button */
+
+.ctaButton {
+    background-color: var(--accentColor);
+    padding: 10px 30px;
+    border-radius: 100px;
+    font-weight: 700;
+}
+
+/*Card Content*/
+
+.statCards {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    min-height: 80vh;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: var(--accentColor);
+    min-height: 65vh;
+    min-width: 25vw;
+    border-radius: 50px;
+    font-family: var(--headerFont);
+    text-align: center;
+}
+
+.card>h2 {
+    font-size: 128px;
+    font-weight: bolder;
+}
+
+.card>p {
+    font-size: 64px;
+    font-weight: 300;
+    padding-top: 50px;
+}
+
+#dl {
+    padding-top: 118px;
+}
+
+@media (width < 1220px) {
+    .mainNav>ul {
+        flex-direction: column;
+        position: absolute;
+        top: 32px;
+        left: 0;
+        right: 0;
+        background: #444;
+        padding: 16px;
+    }
+
+    .statCards {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        flex-direction: column;
+    }
+
+    .card {
+        width: 478px;
+        margin-bottom: 95px;
+    }
+
+    .heroSection h1 {
+        font-size: 64px;
+    }
+}

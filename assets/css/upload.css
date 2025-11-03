@@ -1,0 +1,33 @@
+.upload>h1 {
+    font-size: 128px;
+    margin-bottom: 150px;
+    margin-top: 100px;
+}
+
+.imprintSection>p {
+    font-family: var(--bodyFont);
+    font-size: 32px;
+    text-align: center;
+}
+
+.upload {
+    height: 90vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    flex-flow: column;
+}
+
+.upload>button {
+    height: 150px;
+    width: 150px;
+    border-radius: 100px;
+    background: var(--accentColor);
+    font-size: 120px;
+    border: none;
+    border: none;
+}
+
+.upload>button:hover {
+    cursor: pointer;
+}

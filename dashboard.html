@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HotSource</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <!-- NavBar -->
+        <nav class="mainNav">
+            <a id="logo" href="index.html" aria-label="project logo">Hot Source</a>
+            <span id="burger"><i class="fa-solid fa-bars" aria-label="bruger menu"></i></span>
+            <ul class="navUl">
+                <li><a href="discover.html">Discover</a></li>
+                <li><a href="upload.html">Create</a></li>
+                <li><a href="#">Dashboard</a></li>
+                <li id="regButton"><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hero Section -->
+        <div class="herotext">
+            <h1>Dashboard</h1>
+        </div>
+    </header>
+
+    <!-- Main Section -->
+    <section class="mainContent">
+        <div class="mainCards">
+            <article class="profileCard" aria-label="shows your profile infos">
+                <div id="profilePicture">
+                    <img src="assets/img/snope.jpeg" alt="">
+                </div>
+                <h2>Neo</h2>
+                <p>TheRealNeo</p>
+                <h3>980 Follower</h3>
+            </article>
+        </div>
+        <div class="infoCards">
+            <article aria-label="shows how many downloads you have">
+                <div id="downloads">
+                    <p>Downloads</p>
+                    <h4>240</h4>
+                </div>
+            </article>
+            <article aria-label="shows how many comments you have">
+                <div id="downloads">
+                    <p>Comments</p>
+                    <h4>240</h4>
+                </div>
+            </article>
+            <article aria-label="shows how many views you have">
+                <div id="downloads">
+                    <p>Views</p>
+                    <h4>240</h4>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Card Content -->
+    <section>
+        <div class="mainCards">
+            <article class="card" aria-label="shows your project">
+                <h3>Fentanala</h3>
+                <p id="projectthumb" aria-label="project icon"><i class="fa-regular fa-cloud"></i></p>
+                <div id="tools">
+                    <a aria-label="Link to your project" href=""><i class="fa-solid fa-eye"></i></a>
+                    <a aria-label="Link to edit your project" href=""><i class="fa-solid fa-pen"></i></a>
+                    <a aria-label="Link to delete your project" href=""><i class="fa-solid fa-trash"></i></a>
+                </div>
+                <div id="downloads">
+                    <p>Downloads</p>
+                    <h4>240</h4>
+                </div>
+
+            </article>
+            <article class="card" alt="shows your project">
+                <h3>Neosupp</h3>
+                <p id="projectthumb" aria-label="project icon"><i class="fa-solid fa-suitcase"></i></i></p>
+                <div id="tools">
+                    <a aria-label="Link to your project" href=""><i class="fa-solid fa-eye"></i></a>
+                    <a aria-label="Link to edit your project" href=""><i class="fa-solid fa-pen"></i></a>
+                    <a aria-label="Link to delete your project" href=""><i class="fa-solid fa-trash"></i></a>
+                </div>
+                <div id="downloads">
+                    <p>Downloads</p>
+                    <h4>240</h4>
+                </div>
+            </article>
+            <article class="card" alt="shows your project">
+                <h3>Escape from minecraft</h3>
+                <p id="projectthumb" aria-label="project icon"><i class="fa-solid fa-star"></i></i></p>
+                <div id="tools">
+                    <a aria-label="Link to your project" href=""><i class="fa-solid fa-eye"></i></a>
+                    <a aria-label="Link to edit your project" href=""><i class="fa-solid fa-pen"></i></a>
+                    <a aria-label="Link to delete your project" href=""><i class="fa-solid fa-trash"></i></a>
+                </div>
+                <div id="downloads">
+                    <p>Downloads</p>
+                    <h4>240</h4>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <ul id="footerLaw">
+            <li><a href="imprint.html">Imprint</a></li>
+            <li><a href="privacyPolicy.html">Privacy Policy</a></li>
+        </ul>
+        <ul id="footerSocial">
+            <li><a href="https://github.com/Kragger739" target="_blank" aria-label="link to github from this project"><i
+                        class="fa-brands fa-github"></i></a></li>
+            <li><a href="https://instagram.com" target="_blank" aria-label="link to instagram from this project"><i
+                        class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="https://tiktok.com" target="_blank" aria-label="link to tiktok from this project"><i
+                        class="fa-brands fa-tiktok"></i></a></li>
+        </ul>
+    </footer>
+</body>
+
+<!-- Javascript for burger menu -->
+<script>
+    const burger = document.getElementById('burger');
+    const menu = document.querySelector('ul.navUl');
+
+    burger.addEventListener('click', function (e) {
+        e.stopPropagation(); // Prevent click from bubbling to document
+        menu.classList.toggle('active');
+    });
+
+    document.addEventListener('click', function (e) {
+        if (!menu.contains(e.target) && !burger.contains(e.target)) {
+            menu.classList.remove('active');
+        }
+    });
+</script>
+
+</html>

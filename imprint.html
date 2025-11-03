@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HotSource</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/imprint.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <!-- NavBar -->
+        <nav class="mainNav">
+            <a id="logo" href="index.html" aria-label="project logo">Hot Source</a>
+            <span id="burger"><i class="fa-solid fa-bars" aria-label="bruger menu"></i></span>
+            <ul class="navUl">
+                <li><a href="discover.html">Discover</a></li>
+                <li><a href="upload.html">Create</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li id="regButton"><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+
+        <!-- Imprint section -->
+        <div class="imprintSection">
+            <h1>Imprint</h1>
+            <p>
+                Legal Disclosure (Imprint)<br>
+                This website/project is currently operated by:<br>
+                Neo Jaggi<br>
+                Example Street 1, 12345 City<br>
+                Contact:<br>
+                Email: neo@hotsource.ch
+            </p>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <ul id="footerLaw">
+                <li><a href="imprint.html">Imprint</a></li>
+                <li><a href="privacyPolicy.html">Privacy Policy</a></li>
+            </ul>
+            <ul id="footerSocial">
+                <li><a href="https://github.com/Kragger739" target="_blank"
+                        aria-label="link to github from this project"><i class="fa-brands fa-github"></i></a></li>
+                <li><a href="https://instagram.com" target="_blank" aria-label="link to instagram from this project"><i
+                            class="fa-brands fa-instagram"></i></a></li>
+                <li><a href="https://tiktok.com" target="_blank" aria-label="link to tiktok from this project"><i
+                            class="fa-brands fa-tiktok"></i></a></li>
+            </ul>
+        </footer>
+</body>
+
+<!-- Javascript for burger menu -->
+
+<script>
+    const burger = document.getElementById('burger');
+    const menu = document.querySelector('ul.navUl');
+
+    burger.addEventListener('click', function (e) {
+        e.stopPropagation(); // Prevent click from bubbling to document
+        menu.classList.toggle('active');
+    });
+
+    document.addEventListener('click', function (e) {
+        if (!menu.contains(e.target) && !burger.contains(e.target)) {
+            menu.classList.remove('active');
+        }
+    });
+</script>
+
+</html>
